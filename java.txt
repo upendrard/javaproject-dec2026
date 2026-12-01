@@ -1,1 +1,60 @@
 hi this is our first project
+
+1. GitHub-ல் ஒரு புதிய Repository உருவாக்கவும்
+உங்கள் பிரவுசரில் GitHub.com தளத்திற்குச் சென்று லாகின் (Login) செய்யவும்.
+
+மேல் வலது மூலையில் (Top-right) உள்ள + ஐகானை கிளிக் செய்து, New repository என்பதைத் தேர்ந்தெடுக்கவும்.
+
+Repository name என்ற இடத்தில் ஒரு பெயர் கொடுக்கவும் (உதாரணத்திற்கு: my-first-project).
+
+Public அல்லது Private என்பதைத் தேர்ந்தெடுக்கவும். (குறிப்பு: "Add a README file" என்ற ஆப்ஷனை டிக் செய்ய வேண்டாம்; காலியாகவே உருவாக்கவும்).
+
+Create repository பட்டனை கிளிக் செய்யவும்.
+
+அடுத்து வரும் பக்கத்தில் உள்ள HTTPS இணைப்பை (URL) காப்பி செய்து வைத்துக்கொள்ளவும் (உதாரணம்: [https://github.com/username/my-first-project.git](https://github.com/username/my-first-project.git)).
+
+2. உங்கள் ஃபோல்டரில் Git-ஐ தொடங்கவும் (Initialize)
+நீங்கள் உருவாக்கிய ஃபோல்டரைத் திறக்கவும்.
+
+ஃபோல்டருக்குள் ரைட்-கிளிக் (Right-click) செய்து Open in Terminal (அல்லது Git Bash Here) என்பதைத் தேர்ந்தெடுக்கவும்.
+
+டெர்மினலில் (Terminal) கீழே உள்ள கமாண்டை டைப் செய்து Enter அழுத்தவும்:
+
+Bash
+git init
+(சரிபார்ப்பு: திரையில் Initialized empty Git repository என்ற தகவல் வரும்).
+
+3. Git-ல் உங்கள் பெயர் மற்றும் மின்னஞ்சலை அமைக்கவும் (முதல் முறை மட்டும்)
+உங்கள் கணினியில் ஏற்கனவே Git அமைக்கப்பட்டிருந்தால் இந்தப் படிநிலையைத் தவிர்க்கலாம். இல்லையென்றால் கீழே உள்ள கமாண்டுகளை இயக்கவும்:
+
+Bash
+git config --global user.name "உங்கள் பெயர்"
+git config --global user.email "உங்கள்_github_மின்னஞ்சல்@example.com"
+4. டெக்ஸ்ட் ஃபைலை Stage மற்றும் Commit செய்யவும்
+ஃபோல்டரில் உள்ள டெக்ஸ்ட் ஃபைலை Git கண்காணிப்பில் சேர்க்க (Stage):
+
+Bash
+git add .
+அதை நிரந்தரமாகப் பதிவு செய்ய (Commit):
+
+Bash
+git commit -m "Added text file"
+(சரிபார்ப்பு: 1 file changed என்ற தகவல் திரையில் தோன்றும்).
+
+5. ஃபோல்டரை GitHub உடன் இணைத்து பதிவேற்றவும் (Push)
+பிரதான கிளையின் (Branch) பெயரை main என மாற்றவும்:
+
+Bash
+git branch -M main
+படிநிலை 1-ல் காப்பி செய்த GitHub URL-ஐ இங்கே இணைக்கவும்:
+
+Bash
+git remote add origin https://github.com/உங்கள்-username/repo-name.git
+ஃபைல்களை GitHub-க்கு பதிவேற்றம் (Push) செய்யவும்:
+
+Bash
+git push -u origin main
+(குறிப்பு: முதல் முறை push செய்யும்போது பிரவுசர் திறந்து GitHub லாகின் அனுமதி கேட்கும். அதில் Sign in செய்து அனுமதி கொடுக்கவும்).
+
+இறுதிச் சரிபார்ப்பு:
+பிரவுசரில் உங்கள் GitHub repository பக்கத்தை Refresh செய்து பார்க்கவும். நீங்கள் உருவாக்கிய டெக்ஸ்ட் ஃபைல் அங்கே பதிவேற்றப்பட்டிருக்கும்.
