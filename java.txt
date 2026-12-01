@@ -9,7 +9,7 @@ Repository name என்ற இடத்தில் ஒரு பெயர் 
 
 Public அல்லது Private என்பதைத் தேர்ந்தெடுக்கவும். (குறிப்பு: "Add a README file" என்ற ஆப்ஷனை டிக் செய்ய வேண்டாம்; காலியாகவே உருவாக்கவும்).
 
-Create repository பட்டனை கிளிக் செய்யவும்.
+Create repository பட்டனை கிளிக் செய்யவும்.ok kandippa panren
 
 அடுத்து வரும் பக்கத்தில் உள்ள HTTPS இணைப்பை (URL) காப்பி செய்து வைத்துக்கொள்ளவும் (உதாரணம்: [https://github.com/username/my-first-project.git](https://github.com/username/my-first-project.git)).
 
